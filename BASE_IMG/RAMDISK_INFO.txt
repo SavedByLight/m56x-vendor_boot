@@ -1,0 +1,13 @@
+Parsing boot image: [/home/j/Downloads/extract-via-magiskboot-main/vendor_boot.img]
+VENDOR_BOOT_HDR
+HEADER_VER      [4]
+RAMDISK_SZ      [35483917]
+DTB_SZ          [258792]
+PAGESIZE        [2048]
+NAME            [SRPXJ15A002]
+CMDLINE         [bootconfig loop.max_part=7]
+RAMDISK_FMT     [lz4_legacy]
+RAMDISK_FMT_dlkm [lz4_legacy]
+RAMDISK_FMT_recovery [lz4_legacy]
+unexpected ASN.1 DER tag: expected SEQUENCE, got APPLICATION [19] (primitive)
+VBMETA
